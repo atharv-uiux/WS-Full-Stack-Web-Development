@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+.parent {
+  display: flex;
+  background-color: #1e1e2f; /* Dark Indigo Background */
+  padding: 12px;
+  margin-bottom: 18px;
+}
+.child {
+  color: #ffffff;
+  padding: 16px 18px;
+  font-size: 13px;
+}
+.c1 {
+  background-color: #6c5ce7; /* Purple */
+}
+.c2 {
+  background-color: #00b894; /* Teal Green */
+}
+.c3 {
+  background-color: #e17055; /* Coral Red */
+}
+
+/* Flex Properties */
+.grow-1 {
+  flex: 1;
+}
+
+.grow-2 {
+  flex: 2;
+}
+
+.w-50 {
+  flex: 0 0 45%;
+}
+
+.wrap-box {
+  flex-wrap: wrap;
+}
+
+.full-row {
+  flex-basis: 100%;
+}

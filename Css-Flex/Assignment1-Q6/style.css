@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  padding: 24px 40px;
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+h2 {
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.view-label {
+  margin: 18px 0 12px;
+  font-size: 16px;
+}
+
+.mobile-card {
+  width: 390px;
+  max-width: 100%;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+  padding-bottom: 48px;
+}
+
+.laptop-card {
+  width: 720px;
+  max-width: 100%;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+  padding-bottom: 12px;
+}
+
+.top-header {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  text-align: center;
+  font-weight: 700;
+  font-size: 18px;
+  padding: 18px 12px;
+}
+
+.articles-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 6px 0;
+}
+
+.articles-row {
+  display: flex;
+  gap: 12px;
+  padding: 12px 6px 0;
+}
+
+.article-card {
+  flex: 1;
+  background-color: #fde68a;
+  color: #0f172a;
+  padding: 12px 14px;
+}
+
+.article-card h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.article-card p {
+  margin: 0 0 10px;
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.article-card p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 700px) {
+  .articles-row {
+    flex-direction: column;
+  }
+}
