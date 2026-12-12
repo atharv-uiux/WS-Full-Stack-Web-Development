@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5f6;
+    margin: 10px;
+}
+
+.dashboard {
+    display: grid;
+
+    grid-template-areas:
+        "header header header"
+        "nav main aside"
+        "nav footer footer";
+
+    grid-template-columns: 1fr 3fr 1fr;
+
+    grid-template-rows: 80px 1fr 60px;
+
+    gap: 10px;
+    min-height: 95vh;
+}
+
+header {
+    grid-area: header;
+    background-color: #06e298;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+nav {
+    grid-area: nav;
+    background-color: #dce6f1;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+main {
+    grid-area: main;
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+aside {
+    grid-area: aside;
+    background-color: #e2e8f0;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+footer {
+    grid-area: footer;
+    background-color: #09ec82;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 5px;
+}

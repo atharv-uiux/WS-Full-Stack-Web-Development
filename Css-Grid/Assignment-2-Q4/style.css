@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.collage-frame {
+  position: relative;
+  width: 600px;
+  aspect-ratio: 1 / 1;
+  background-color: #b5a300;
+  overflow: hidden;
+}
+
+.circle-item {
+  position: absolute;
+  width: 39%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 6px solid #b5a300;
+  z-index: 2;
+}
+
+.circle-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.item-wolf {
+  top: 2%;
+  left: 5%;
+}
+
+.item-tiger {
+  top: 2%;
+  right: 5%;
+}
+
+.item-lioness {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 41%;
+  z-index: 3;
+}
+
+.item-husky {
+  bottom: 2%;
+  left: 5%;
+}
+
+.item-bear {
+  bottom: 2%;
+  right: 5%;
+}
+
+.nature-shape {
+  position: absolute;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.nature-shape img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.shape-top {
+  top: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24%;
+  height: 22%;
+  border-radius: 0 0 50% 50%;
+}
+
+.shape-bottom {
+  bottom: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24%;
+  height: 22%;
+  border-radius: 50% 50% 0 0;
+}
+
+.shape-left {
+  left: 12%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 22%;
+  height: 24%;
+  border-radius: 0 50% 50% 0;
+}
+
+.shape-right {
+  right: 12%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 22%;
+  height: 24%;
+  border-radius: 50% 0 0 50%;
+}
+
+@media (max-width: 640px) {
+  .collage-frame {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .circle-item {
+    border-width: 4px;
+  }
+}

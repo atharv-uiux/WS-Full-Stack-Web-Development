@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diagonal CSS Grid Layout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grid-wrapper">
+    <svg class="layout-svg" viewBox="0 0 1000 380" preserveAspectRatio="none">
+      <defs>
+        <!-- 1. Top-Left Sunset River -->
+        <clipPath id="clip-top-left">
+          <polygon points="0,0 370,0 0,275" />
+        </clipPath>
+
+        <!-- 2. Top-Center Grey Diamond -->
+        <clipPath id="clip-center-diamond">
+          <polygon points="378,0 666,0 426,204 276,84" />
+        </clipPath>
+
+        <!-- 3. Bottom-Left Arch Bridge -->
+        <clipPath id="clip-bottom-left">
+          <polygon points="0,283 271,88 602,380 0,380" />
+        </clipPath>
+
+        <!-- 4. Bottom-Right Misty Mountains (Curved Top-Right Edge) -->
+        <clipPath id="clip-bottom-right">
+          <path d="M 672,2 L 431,208 L 610,380 L 900,380 L 900,200 Q 815,105 672,2 Z" />
+        </clipPath>
+
+        <!-- 5. Top-Right Sunset Hills (Curved Bottom-Left Edge) -->
+        <clipPath id="clip-top-right">
+          <path d="M 679,0 L 900,0 L 900,192 Q 818,98 679,0 Z" />
+        </clipPath>
+      </defs>
+
+      <!-- Panel 1: Top-Left Image -->
+      <image
+        href="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80"
+        x="0" y="0" width="420" height="300"
+        preserveAspectRatio="xMidYMid slice"
+        clip-path="url(#clip-top-left)"
+      />
+
+      <!-- Panel 2: Center Grey Text Diamond -->
+      <rect
+        x="260" y="0" width="420" height="220"
+        fill="#8e8e8e"
+        clip-path="url(#clip-center-diamond)"
+      />
+
+      <!-- Panel 3: Bottom-Left Arch Bridge Image -->
+      <image
+        href="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80"
+        x="0" y="80" width="620" height="310"
+        preserveAspectRatio="xMidYMid slice"
+        clip-path="url(#clip-bottom-left)"
+      />
+
+      <!-- Panel 4: Bottom-Right Misty Mountain Image -->
+      <image
+        href="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80"
+        x="420" y="0" width="500" height="390"
+        preserveAspectRatio="xMidYMid slice"
+        clip-path="url(#clip-bottom-right)"
+      />
+
+      <!-- Panel 5: Top-Right Sunset Hills Image -->
+      <image
+        href="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80"
+        x="670" y="0" width="240" height="210"
+        preserveAspectRatio="xMidYMid slice"
+        clip-path="url(#clip-top-right)"
+      />
+    </svg>
+
+    <!-- Text Overlay inside the Grey Diamond -->
+    <div class="diamond-content">
+      <h2>THIS GRID WORKS<br />IN INTERNET EXPLORER</h2>
+      <p>
+        Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam
+        nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat
+        volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation
+        ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.
+        Duis autem
+      </p>
+    </div>
+  </div>
+</body>
+</html>

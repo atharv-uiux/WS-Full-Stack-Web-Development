@@ -1,0 +1,68 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #f5f5e8;
+}
+
+.container {
+    display: grid;
+
+    grid-template-columns: 240px 240px 240px;
+    grid-template-rows: 240px 240px 240px;
+
+    gap: 10px;
+
+    padding: 10px;
+    background-color: white;
+
+    width: fit-content;
+    margin: auto;
+}
+
+.container div {
+    font-size: 100px;
+    color: black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* 9 Different Colors */
+
+.box1 {
+    background-color: #df4438;
+}
+
+.box2 {
+    background-color: #ed963d;
+}
+
+.box3 {
+    background-color: #68a653;
+}
+
+.box4 {
+    background-color: #3479b9;
+}
+
+.box5 {
+    background-color: #b47eae;
+}
+
+.box6 {
+    background-color: #f4d5a5;
+}
+
+.box7 {
+    background-color: #b5ac87;
+}
+
+.box8 {
+    background-color: #d5e3ae;
+}
+
+.box9 {
+    background-color: #69c1df;
+}
