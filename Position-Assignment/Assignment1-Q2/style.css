@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 24px 36px;
+  background-color: #ffffff;
+  color: #111827;
+}
+
+h2 {
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  max-width: 920px;
+  height: 400px;
+  background-image: url("https://picsum.photos/id/1018/1400/700");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(30, 41, 59, 0.45);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  color: #ffffff;
+  padding: 20px;
+  max-width: 680px;
+}
+
+.hero-content h1 {
+  margin: 0 0 12px;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.18;
+}
+
+.hero-content p {
+  margin: 0 0 24px;
+  font-size: 13px;
+  color: #f1f5f9;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 10px 22px;
+  border-radius: 999px;
+}
+
+.btn-outline {
+  color: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  background-color: rgba(15, 23, 42, 0.25);
+}
+
+.btn-solid {
+  color: #ffffff;
+  background-color: #2dd4bf;
+  border: 1.5px solid #2dd4bf;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    height: 320px;
+  }
+
+  .hero-content h1 {
+    font-size: 26px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
