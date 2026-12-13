@@ -1,0 +1,388 @@
+/* 1. BASIC SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #F7F5EF;
+    color: #252B29;
+}
+:root {
+    --primary: #176B55;
+    --secondary: #D6A85F;
+    --dark: #252B29;
+    --light: #F7F5EF;
+}
+.section-padding {
+    padding: 65px 0;
+}
+
+/* 2. NAVBAR */
+.navbar {
+    padding: 12px 0;
+}
+.navbar-brand {
+    color: var(--primary);
+    font-size: 23px;
+}
+.nav-link {
+    color: #333;
+    font-size: 13px;
+    margin: 0 7px;
+}
+.nav-link:hover {
+    color: var(--primary);
+}
+/* COMMON BUTTON */
+.main-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+.main-btn:hover {
+    background: var(--secondary);
+    color: var(--dark);
+}
+/* 3. HERO SECTION */
+.hero {
+    height: 510px;
+    margin-top: 65px;
+    position: relative;
+    background:
+    url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600")
+    center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(20, 40, 33, 0.60);
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    padding-top: 10px;
+}
+.hero-content h1 {
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.hero-content h3 {
+    font-size: 22px;
+    font-weight: 400;
+}
+.hero-content p {
+    font-size: 13px;
+}
+/* SEARCH BOX */
+.search-box {
+    background: white;
+    padding: 18px;
+    border-radius: 8px;
+    margin-top: 55px;
+    text-align: left;
+}
+.search-box label {
+    color: var(--dark);
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+.search-box .form-select {
+    font-size: 12px;
+    padding: 10px;
+}
+/* 4. SECTION HEADING */
+.section-heading {
+    margin-bottom: 30px;
+}
+.section-heading h2 {
+    font-size: 25px;
+    font-weight: 600;
+    color: var(--dark);
+}
+.section-heading p {
+    font-size: 12px;
+    color: #777;
+}
+/* 5. PROPERTY CARDS */
+.property-card {
+    background: white;
+    border-radius: 7px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    height: 100%;
+    transition: 0.3s;
+}
+.property-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0,0,0,0.15);
+}
+.property-card img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+}
+.property-info {
+    padding: 13px;
+}
+.property-info h5 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+.property-info p {
+    font-size: 11px;
+    color: #777;
+    margin-bottom: 10px;
+}
+.property-info strong {
+    color: var(--primary);
+    font-size: 12px;
+}
+.property-info span {
+    font-size: 10px;
+}
+.tag {
+    background: var(--secondary);
+    color: var(--dark);
+    padding: 4px 9px;
+    border-radius: 3px;
+}
+/* 6. WIDE SELECTION */
+.small-title {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 600;
+}
+#about h2 {
+    font-size: 27px;
+    font-weight: 600;
+    margin: 12px 0;
+}
+#about p {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.8;
+}
+.image-gallery {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 10px;
+    height: 340px;
+}
+.image-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.small-images {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+}
+.feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+.feature-list li {
+    font-size: 13px;
+    margin: 12px 0;
+}
+.feature-list i {
+    color: var(--primary);
+    margin-right: 8px;
+}
+/* 7. WHY CHOOSE US */
+.why-section {
+    position: relative;
+    padding: 70px 0;
+    background:
+    url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1600")
+    center/cover no-repeat;
+}
+.why-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 45, 37, 0.86);
+}
+.why-section h2 {
+    font-size: 30px;
+    font-weight: 600;
+}
+.why-section h5 {
+    font-size: 16px;
+    color: var(--secondary);
+}
+.why-section p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #e3e3e3;
+}
+/* CONTACT FORM */
+.contact-form {
+    background: white;
+    padding: 25px;
+    border-radius: 7px;
+    color: var(--dark);
+}
+.contact-form h4 {
+    font-size: 19px;
+    font-weight: 600;
+}
+.contact-form p {
+    color: #777;
+}
+.contact-form .form-control,
+.contact-form .form-select {
+    font-size: 12px;
+    margin: 12px 0;
+    padding: 11px;
+}
+/* 8. TESTIMONIALS */
+.testimonial-section {
+    background: #F0EEE7;
+    padding: 60px 0;
+}
+.testimonial-card {
+    background: white;
+    text-align: center;
+    padding: 25px 18px;
+    border-radius: 8px;
+    height: 100%;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+.testimonial-card img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+.testimonial-card h5 {
+    font-size: 14px;
+    font-weight: 600;
+}
+.testimonial-card p {
+    font-size: 12px;
+    color: #777;
+    margin-top: 10px;
+}
+.stars {
+    color: var(--secondary);
+}
+/* 9. NEWSLETTER */
+.newsletter {
+    background: var(--primary);
+    color: white;
+    padding: 35px 0;
+}
+.newsletter h3 {
+    font-size: 20px;
+}
+.newsletter p {
+    font-size: 12px;
+    margin-bottom: 0;
+}
+.newsletter .form-control {
+    font-size: 12px;
+    padding: 11px;
+}
+/* 10. FOOTER */
+.footer {
+    background: var(--dark);
+    color: white;
+    padding: 45px 0 20px;
+}
+.footer h3 {
+    font-size: 22px;
+    color: var(--secondary);
+    margin-bottom: 15px;
+}
+.footer h5 {
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+.footer p {
+    color: #ccc;
+    font-size: 12px;
+    line-height: 1.8;
+}
+.footer a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+.footer a:hover {
+    color: var(--secondary);
+}
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+.social-icons a {
+    font-size: 19px;
+}
+.footer hr {
+    border-color: #777;
+    margin-top: 30px;
+}
+/* 11. RESPONSIVE DESIGN */
+@media (max-width: 991px) {
+    .navbar-nav {
+        padding-top: 15px;
+    }
+    .hero {
+        height: 580px;
+    }
+    .search-box {
+        margin-top: 30px;
+    }
+    .property-card img {
+        height: 180px;
+    }
+}
+@media (max-width: 576px) {
+    .hero {
+        height: 650px;
+    }
+    .hero-content h1 {
+        font-size: 27px;
+    }
+    .hero-content h3 {
+        font-size: 17px;
+    }
+    .search-box {
+        padding: 15px;
+    }
+    .section-heading h2 {
+        font-size: 21px;
+    }
+    .image-gallery {
+        height: 250px;
+    }
+    .why-section h2 {
+        font-size: 24px;
+    }
+    .newsletter .d-flex {
+        margin-top: 15px;
+    }
+    .newsletter .btn {
+        white-space: nowrap;
+    }
+}

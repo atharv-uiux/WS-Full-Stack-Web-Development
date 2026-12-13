@@ -1,0 +1,578 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DreamHome - Real Estate Website</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 1. NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white fixed-top shadow-sm">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+            <i class="bi bi-house-door-fill"></i> DreamHome
+        </a>
+
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#properties">Properties</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#featured">Featured</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                <li class="nav-item ms-lg-3">
+                    <a href="#contact" class="btn main-btn">Login / Register</a>
+                </li>
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- 2. HERO SECTION -->
+<section class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content text-center">
+
+        <h1>YOUR DREAM HOME</h1>
+        <h3>IS JUST A CLICK AWAY</h3>
+
+        <p>Find the perfect property for your lifestyle.</p>
+
+        <a href="#properties" class="btn main-btn mt-2">
+            Explore Properties
+        </a>
+
+        <!-- Search Box -->
+        <div class="search-box shadow">
+
+            <div class="row g-2">
+
+                <div class="col-md-3">
+                    <label>Location</label>
+                    <select class="form-select">
+                        <option>Select Location</option>
+                        <option>Mumbai</option>
+                        <option>Pune</option>
+                        <option>Kolhapur</option>
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label>Property Type</label>
+                    <select class="form-select">
+                        <option>Property Type</option>
+                        <option>Apartment</option>
+                        <option>Villa</option>
+                        <option>House</option>
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label>Price Range</label>
+                    <select class="form-select">
+                        <option>Select Price</option>
+                        <option>10 - 25 Lakhs</option>
+                        <option>25 - 50 Lakhs</option>
+                        <option>50 Lakhs - 1 Cr</option>
+                    </select>
+                </div>
+
+                <div class="col-md-3 d-flex align-items-end">
+                    <button class="btn main-btn w-100">
+                        <i class="bi bi-search"></i> Search
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- 3. EXPLORE PROPERTIES -->
+<section class="section-padding" id="properties">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <h2>Explore Our Properties</h2>
+            <p>Find the best property for your dream home</p>
+        </div>
+
+        <div class="row g-3">
+
+            <!-- Property 1 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="property-card">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="Modern House">
+                    <div class="property-info">
+                        <span class="tag">For Sale</span>
+                        <h5>Luxury Modern Villa</h5>
+                        <p><i class="bi bi-geo-alt"></i> Mumbai, India</p>
+                        <div class="d-flex justify-content-between">
+                            <strong>₹85 Lakhs</strong>
+                            <span>3 Beds | 2 Baths</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 2 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="property-card">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="House">
+                    <div class="property-info">
+                        <span class="tag">For Sale</span>
+                        <h5>Beautiful Family House</h5>
+                        <p><i class="bi bi-geo-alt"></i> Pune, India</p>
+                        <div class="d-flex justify-content-between">
+                            <strong>₹65 Lakhs</strong>
+                            <span>3 Beds | 2 Baths</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 3 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="property-card">
+                    <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600" alt="Villa">
+                    <div class="property-info">
+                        <span class="tag">For Rent</span>
+                        <h5>Premium Family Villa</h5>
+                        <p><i class="bi bi-geo-alt"></i> Bangalore, India</p>
+                        <div class="d-flex justify-content-between">
+                            <strong>₹35,000/mo</strong>
+                            <span>4 Beds | 3 Baths</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 4 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="property-card">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600" alt="Modern Home">
+                    <div class="property-info">
+                        <span class="tag">For Sale</span>
+                        <h5>Elegant Modern Home</h5>
+                        <p><i class="bi bi-geo-alt"></i> Kolhapur, India</p>
+                        <div class="d-flex justify-content-between">
+                            <strong>₹75 Lakhs</strong>
+                            <span>3 Beds | 2 Baths</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 5 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="property-card">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600" alt="House">
+                    <div class="property-info">
+                        <span class="tag">For Sale</span>
+                        <h5>Modern Dream House</h5>
+                        <p><i class="bi bi-geo-alt"></i> Nashik, India</p>
+                        <div class="d-flex justify-content-between">
+                            <strong>₹95 Lakhs</strong>
+                            <span>4 Beds | 3 Baths</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 6 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="property-card">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600" alt="Villa">
+                    <div class="property-info">
+                        <span class="tag">For Sale</span>
+                        <h5>Green Garden Villa</h5>
+                        <p><i class="bi bi-geo-alt"></i> Goa, India</p>
+                        <div class="d-flex justify-content-between">
+                            <strong>₹1.2 Cr</strong>
+                            <span>4 Beds | 3 Baths</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 8 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="property-card">
+                    <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=600" alt="House">
+                    <div class="property-info">
+                        <span class="tag">For Sale</span>
+                        <h5>Premium Luxury House</h5>
+                        <p><i class="bi bi-geo-alt"></i> Hyderabad, India</p>
+                        <div class="d-flex justify-content-between">
+                            <strong>₹90 Lakhs</strong>
+                            <span>3 Beds | 2 Baths</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-4">
+            <a href="#featured" class="btn main-btn">Load More</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- 4. WIDE SELECTION -->
+<section class="section-padding" id="about">
+
+    <div class="container">
+
+        <div class="row align-items-center g-4">
+
+            <div class="col-lg-7">
+                <div class="image-gallery">
+
+                    <img class="big-image"
+                    src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000"
+                    alt="Interior Design">
+
+                    <div class="small-images">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600" alt="Interior">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Interior">
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+
+                <span class="small-title">OUR PROPERTIES</span>
+
+                <h2>Wide Selection Of Properties</h2>
+
+                <p>
+                    Discover beautiful homes, apartments and luxury
+                    villas designed for comfortable living.
+                </p>
+
+                <p>
+                    We help you find your dream property with
+                    professional support and trusted services.
+                </p>
+
+                <ul class="feature-list">
+                    <li><i class="bi bi-check-circle-fill"></i> Best Property Locations</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Affordable Prices</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Professional Support</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Trusted Real Estate Agents</li>
+                </ul>
+
+                <a href="#contact" class="btn main-btn">Read More</a>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- 5. WHY CHOOSE US -->
+<section class="why-section">
+
+    <div class="why-overlay"></div>
+
+    <div class="container position-relative">
+
+        <div class="row align-items-center g-4">
+
+            <div class="col-lg-7 text-white">
+
+                <h2>Why Our Service Is The Perfect Choice?</h2>
+
+                <p class="mt-3">
+                    We provide reliable property solutions
+                    to make your home buying journey easy.
+                </p>
+
+                <div class="row mt-4">
+
+                    <div class="col-md-6">
+                        <h5>01. Expert Team</h5>
+                        <p>Our professional team helps you find the best properties.</p>
+                    </div>
+
+                    <div class="col-md-6">
+                        <h5>02. Best Deals</h5>
+                        <p>Get affordable property deals according to your budget.</p>
+                    </div>
+
+                    <div class="col-md-6">
+                        <h5>03. Trusted Service</h5>
+                        <p>We offer reliable and transparent real estate services.</p>
+                    </div>
+
+                    <div class="col-md-6">
+                        <h5>04. Easy Process</h5>
+                        <p>Simple and smooth process for buying your dream home.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Contact Form -->
+            <div class="col-lg-5" id="contact">
+
+                <div class="contact-form">
+
+                    <h4>Get Your Dream Property</h4>
+                    <p>Contact our team today</p>
+
+                    <form>
+                        <input type="text" class="form-control" placeholder="Your Name" required>
+
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+
+                        <input type="tel" class="form-control" placeholder="Phone Number">
+
+                        <select class="form-select">
+                            <option>Select Property Type</option>
+                            <option>Apartment</option>
+                            <option>Villa</option>
+                            <option>House</option>
+                        </select>
+
+                        <textarea class="form-control" rows="3" placeholder="Your Message"></textarea>
+
+                        <button type="submit" class="btn main-btn w-100">
+                            Submit Now
+                        </button>
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- 6. FEATURED LISTINGS -->
+<section class="section-padding" id="featured">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <h2>Featured Listings</h2>
+            <p>Explore our handpicked premium properties</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6">
+                <div class="property-card">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700" alt="Featured Villa">
+                    <div class="property-info">
+                        <span class="tag">Featured</span>
+                        <h5>Luxury Dream Villa</h5>
+                        <p><i class="bi bi-geo-alt"></i> Mumbai</p>
+                        <strong>₹1.25 Crore</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="property-card">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700" alt="Featured House">
+                    <div class="property-info">
+                        <span class="tag">Featured</span>
+                        <h5>Beautiful Modern Home</h5>
+                        <p><i class="bi bi-geo-alt"></i> Pune</p>
+                        <strong>₹90 Lakhs</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="property-card">
+                    <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=700" alt="Featured Property">
+                    <div class="property-info">
+                        <span class="tag">Featured</span>
+                        <h5>Premium Family House</h5>
+                        <p><i class="bi bi-geo-alt"></i> Goa</p>
+                        <strong>₹1.10 Crore</strong>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- 7. TESTIMONIALS -->
+<section class="testimonial-section">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <h2>Testimonials</h2>
+            <p>What our happy customers say</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6">
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/100?img=12" alt="Customer">
+                    <h5>Rahul Sharma</h5>
+                    <div class="stars">★★★★★</div>
+                    <p>Excellent service! I found my dream home with their help.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/100?img=47" alt="Customer">
+                    <h5>Priya Patil</h5>
+                    <div class="stars">★★★★★</div>
+                    <p>Very professional team and a smooth property buying experience.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/100?img=33" alt="Customer">
+                    <h5>Amit Desai</h5>
+                    <div class="stars">★★★★★</div>
+                    <p>Great properties, affordable prices and excellent support.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- 8. NEWSLETTER -->
+<section class="newsletter">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+                <h3>Subscribe To Our Newsletter</h3>
+                <p>Get the latest property updates.</p>
+            </div>
+
+            <div class="col-md-6">
+                <form class="d-flex gap-2">
+                    <input type="email" class="form-control" placeholder="Enter Your Email">
+                    <button class="btn main-btn">Subscribe</button>
+                </form>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- 9. FOOTER -->
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+                <h3><i class="bi bi-house-door-fill"></i> DreamHome</h3>
+                <p>
+                    Find your dream property with our trusted
+                    real estate services.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-2 col-md-4">
+                <h5>Explore</h5>
+                <a href="#">Home</a>
+                <a href="#properties">Properties</a>
+                <a href="#about">About Us</a>
+                <a href="#featured">Featured</a>
+            </div>
+
+            <div class="col-lg-3 col-md-4">
+                <h5>Quick Links</h5>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Our Services</a>
+                <a href="#contact">Contact Us</a>
+            </div>
+
+            <div class="col-lg-3 col-md-4">
+                <h5>Contact Us</h5>
+                <p><i class="bi bi-geo-alt"></i> Maharashtra, India</p>
+                <p><i class="bi bi-telephone"></i> +91 9876543210</p>
+                <p><i class="bi bi-envelope"></i> info@dreamhome.com</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="text-center mb-0">
+            © 2026 DreamHome. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
