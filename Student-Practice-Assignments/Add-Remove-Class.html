@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Remove Class</title>
+    <style>
+        .active {
+            color: rgb(255, 255, 255);
+            background-color: rgb(255, 174, 0);
+            font-size: 25px;
+        }
+    </style>
+</head>
+<body>
+    <h2 id="text">Hello JavaScript</h2>
+    <button onclick="addClass()">Add Class</button>
+    <button onclick="removeClass()">Remove Class</button>
+    <script>
+        function addClass() {
+            document.getElementById("text").classList.add("active");
+        }
+        function removeClass() {
+            document.getElementById("text").classList.remove("active");
+        }
+    </script>
+</body>
+</html>

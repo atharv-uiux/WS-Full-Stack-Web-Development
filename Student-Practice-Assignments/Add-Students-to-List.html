@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student List</title>
+</head>
+<body>
+    <h2>Add Students to List</h2>
+    <input type="text" id="student"
+    placeholder="Enter Student Name">
+    <button onclick="addStudent()">Add Student</button>
+    <ul id="studentList"></ul>
+    <script>
+        function addStudent() {
+            let name = document.getElementById("student").value;
+            if (name.trim() === "") {
+                alert("Enter Student Name");
+                return;
+            }
+            let li = document.createElement("li");
+            li.textContent = name;
+            document.getElementById("studentList").appendChild(li);
+            document.getElementById("student").value = "";
+        }
+    </script>
+</body>
+</html>

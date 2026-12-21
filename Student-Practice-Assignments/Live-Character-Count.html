@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Character Count</title>
+</head>
+<body>
+    <h2>Live Character Count</h2>
+    <textarea id="message"
+    oninput="countCharacters()"></textarea>
+    <p>Character Count: <span id="count">0</span></p>
+    <script>
+        function countCharacters() {
+            let text = document.getElementById("message").value;
+            document.getElementById("count").textContent =
+            text.length;
+        }
+    </script>
+</body>
+</html>

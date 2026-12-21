@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Image</title>
+</head>
+<body>
+    <h2>Change Image</h2>
+    <img id="myImage"
+    src="D:\WS-Full-Stack-Web-Development\Student-Practice-Assignments\image1.jpg"
+    width="200">
+    <br><br>
+    <button onclick="changeImage()">Change Image</button>
+    <script>
+        function changeImage() {
+
+            document.getElementById("myImage").setAttribute(
+                "src",
+                "image.jpeg"
+            );
+        }
+    </script>
+</body>
+</html>
