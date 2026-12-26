@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 8</title>
+</head>
+<body>
+    <h2>Count Elements by Class</h2>
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+    <div class="box">Box 4</div>
+    <div class="box">Box 5</div>
+    <br>
+    <button onclick="countBoxes()">Count Boxes</button>
+    <button onclick="changeColor()">Change Background</button>
+    <p id="result"></p>
+    <script>
+        function countBoxes() {
+            let boxes = document.getElementsByClassName("box");
+            document.getElementById("result").textContent =
+                "Total boxes: " + boxes.length;
+        }
+        function changeColor() {
+            let boxes = document.getElementsByClassName("box");
+            for (let i = 0; i < boxes.length; i++) {
+                boxes[i].style.backgroundColor = "lightblue";
+            }
+        }
+    </script>
+</body>
+</html>

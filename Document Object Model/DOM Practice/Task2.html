@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 2</title>
+</head>
+<body>
+    <h2>Change the Color of All Paragraphs</h2>
+    <p class="info">This is paragraph 1.</p>
+    <p class="info">This is paragraph 2.</p>
+    <p class="info">This is paragraph 3.</p>
+    <p class="info">This is paragraph 4.</p>
+    <p class="info">This is paragraph 5.</p>
+    <button onclick="highlightParagraphs()">
+        Highlight Paragraphs
+    </button>
+    <script>
+        function highlightParagraphs() {
+            let paragraphs = document.getElementsByClassName("info");
+            for (let i = 0; i < paragraphs.length; i++) {
+                paragraphs[i].style.color = "blue";
+                paragraphs[i].style.backgroundColor = "lightyellow";
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 10</title>
+</head>
+<body>
+    <h2>Student Result Dashboard</h2>
+    <div id="resultContainer">
+        <h3>Student Marks</h3>
+        <table border="1" cellpadding="10">
+            <tr>
+                <th>Student</th>
+                <th>Marks</th>
+            </tr>
+            <tr>
+                <td class="studentName">Rahul</td>
+                <td class="mark">85</td>
+            </tr>
+            <tr>
+                <td class="studentName">Priya</td>
+                <td class="mark">92</td>
+            </tr>
+            <tr>
+                <td class="studentName">Amit</td>
+                <td class="mark">68</td>
+            </tr>
+            <tr>
+                <td class="studentName">Sneha</td>
+                <td class="mark">78</td>
+            </tr>
+            <tr>
+                <td class="studentName">Neha</td>
+                <td class="mark">95</td>
+            </tr>
+        </table>
+        <div id="summary"></div>
+    </div>
+    <br>
+    <button onclick="showResults()">Show Results</button>
+    <script>
+        function showResults() {
+            let container = document.getElementById("resultContainer");
+            let names = document.getElementsByClassName("studentName");
+            let rows = document.getElementsByTagName("tr");
+            let heading = document.querySelector("h3");
+            let marks = document.querySelectorAll(".mark");
+            heading.textContent = "Student Result";
+            let total = 0;
+            let highest = 0;
+            for (let i = 0; i < marks.length; i++) {
+                let mark = Number(marks[i].textContent);
+                total += mark;
+                if (mark > highest) {
+                    highest = mark;
+                }
+            }
+            let average = total / marks.length;
+            document.getElementById("summary").innerHTML = `
+                <h3>Result Summary</h3>
+                <ul>
+                    <li>Total Students: ${names.length}</li>
+                    <li>Average Marks: ${average.toFixed(1)}</li>
+                    <li>Highest Marks: ${highest}</li>
+                </ul>
+            `;
+        }
+    </script>
+</body>
+</html>

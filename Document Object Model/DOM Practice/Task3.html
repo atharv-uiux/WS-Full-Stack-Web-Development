@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 3</title>
+</head>
+<body>
+    <h2>Update All List Items</h2>
+    <ul>
+        <li>Java</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C++</li>
+        <li>PHP</li>
+    </ul>
+    <button onclick="updateLanguages()">Update Languages</button>
+    <script>
+        function updateLanguages() {
+            let languages = document.getElementsByTagName("li");
+            for (let i = 0; i < languages.length; i++) {
+                languages[i].textContent = "Language Updated";
+
+            }
+        }
+    </script>
+</body>
+</html>

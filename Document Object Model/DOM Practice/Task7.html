@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 7</title>
+</head>
+<body>
+    <h2>Our Products</h2>
+    <button onclick="loadProducts()">Load Products</button>
+    <div id="productContainer"></div>
+    <script>
+        function loadProducts() {
+            document.getElementById("productContainer").innerHTML = `
+                <div class="card">
+                    <h3>Keyboard</h3>
+                    <p>Price: ₹799</p>
+                    <button>Buy Now</button>
+                </div>
+                <div class="card">
+                    <h3>Mouse</h3>
+                    <p>Price: ₹399</p>
+                    <button>Buy Now</button>
+                </div>
+                <div class="card">
+                    <h3>Monitor</h3>
+                    <p>Price: ₹8,999</p>
+                    <button>Buy Now</button>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>

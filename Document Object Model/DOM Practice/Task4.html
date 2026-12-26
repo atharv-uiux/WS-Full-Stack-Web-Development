@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 4</title>
+</head>
+<body>
+    <h2>Change the First Matching Element</h2>
+    <p class="message">This is message one.</p>
+    <p class="message">This is message two.</p>
+    <p class="message">This is message three.</p>
+    <button onclick="showMessage()">Show Message</button>
+    <script>
+        function showMessage() {
+            let message = document.querySelector(".message");
+            message.textContent = "This is the first message";
+
+        }
+    </script>
+</body>
+</html>

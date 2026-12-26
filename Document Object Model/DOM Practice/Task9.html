@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 9</title>
+</head>
+<body>
+    <h3>My Task List</h3>
+    <input type="text" id="taskInput" placeholder="Enter a task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+    <p id="totalTasks"></p>
+    <script>
+        document.querySelector("#taskList").innerHTML = `
+            <li>Complete JavaScript assignment</li>
+            <li>Practice DOM selectors</li>
+        `;
+        function addTask() {
+            let input = document.querySelector("#taskInput");
+            let task = input.value;
+            if (task.trim() === "") {
+                alert("Please enter a task");
+                return;
+            }
+            let taskList = document.querySelector("#taskList");
+            taskList.innerHTML += `<li>${task}</li>`;
+            input.value = "";
+            updateTotal();
+        }
+        function updateTotal() {
+            let tasks = document.querySelectorAll("#taskList li");
+            document.getElementById("totalTasks").textContent =
+                "Total tasks: " + tasks.length;
+        }
+        updateTotal();
+    </script>
+</body>
+</html>

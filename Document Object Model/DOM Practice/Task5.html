@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 5</title>
+</head>
+<body>
+    <h2>Select and Update Multiple Elements</h2>
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript</div>
+    <div class="card">Python</div>
+    <div class="card">Java</div>
+    <div class="card">PHP</div>
+    <button onclick="updateCards()">Update All Cards</button>
+    <script>
+        function updateCards() {
+            let cards = document.querySelectorAll(".card");
+            cards.forEach(function(card) {
+                card.textContent = "JavaScript DOM Card";
+            });
+        }
+    </script>
+</body>
+</html>
